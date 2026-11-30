@@ -1,0 +1,22 @@
+# Read the input file
+f = open("xyz.csv", "r")
+data = f.read()
+f.close()
+
+search_word = input("Enter search word:python")
+replace_word = input("Enter replacement word:java ")
+
+# Replace the word
+data = data.replace(search_word, replace_word)
+
+# Write into output file
+f = open("output.csv", "w")
+f.write(data)
+f.close()
+
+print("Word replaced successfully!")
+print(data)
+
+output:Enter search word:python
+Enter replacement word:java 
+Word replaced successfully!
